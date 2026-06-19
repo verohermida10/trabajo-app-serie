@@ -1,0 +1,39 @@
+body {
+  background-color: #1f1f2e;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: #2e2e45;
+  width: 220px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+button {
+  padding: 8px;
+  margin-top: 10px;
+}
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
